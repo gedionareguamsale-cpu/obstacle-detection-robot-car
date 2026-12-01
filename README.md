@@ -40,3 +40,7 @@ Next Steps
 
 Update 25.11.2026
 The LIDAR sensor is now mounted on the car using custom 3D printed bridge.
+
+Update 1.12.2026
+We have finished the hardware assembly and electrical connections. All the main components, including the ultrasonic sensor, LiDAR sensor, Arduino board, and Buck Converter, are now connected to the robot car.
+
