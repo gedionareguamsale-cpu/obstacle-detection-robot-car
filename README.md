@@ -44,3 +44,14 @@ The LIDAR sensor is now mounted on the car using custom 3D printed bridge.
 Update 1.12.2026
 We have finished the hardware assembly and electrical connections. All the main components, including the ultrasonic sensor, LiDAR sensor, Arduino board, and Buck Converter, are now connected to the robot car.
 
+ Update 07.12.2026
+
+Completed Tasks
+
+- Developed the Arduino UNO code for motor control and obstacle avoidance.
+- Developed the ESP32 code for processing RPLIDAR C1 data.
+- Added communication between Arduino UNO and ESP32 using I2C.
+- Successfully compiled both programs in Arduino IDE.
+- Uploaded both programs to GitHub.
+
+
