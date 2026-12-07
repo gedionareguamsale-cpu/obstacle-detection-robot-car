@@ -2,10 +2,10 @@
 #include "RPLidarC1.h"
 #include <Wire.h>
 
-#define RXpin 33
-#define TXpin 26
-#define SDA_PIN 21
-#define SCL_PIN 22
+#define RXpin 17
+#define TXpin 16
+#define SDA_PIN 19
+#define SCL_PIN 20
 #define UNO_ADDRESS 8
 
 HardwareSerial C1UART(2);
